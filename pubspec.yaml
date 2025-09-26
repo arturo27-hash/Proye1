@@ -1,0 +1,28 @@
+name: portfolio_pro
+description: "Un portafolio profesional en Flutter con un diseño renovado."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Añade esta dependencia para usar Google Fonts.
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Asegúrate de crear esta carpeta y añadir tus imágenes.
+  assets:
+    - assets/images/
